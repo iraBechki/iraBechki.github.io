@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Blog</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .blog-post {
+            background: white;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .blog-post:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+        }
+
+        .blog-post h2 {
+            color: #667eea;
+            margin-bottom: 0.5rem;
+            font-size: 1.8rem;
+        }
+
+        .post-meta {
+            color: #888;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            font-style: italic;
+        }
+
+        .blog-post p {
+            color: #555;
+            margin-bottom: 1rem;
+        }
+
+        .read-more {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        .read-more:hover {
+            color: #764ba2;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: 3rem;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            .blog-post {
+                padding: 1.5rem;
+            }
+
+            .blog-post h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>My Blog</h1>
+        <p>Thoughts, ideas, and experiences</p>
+    </header>
+
+    <div class="container">
+        <article class="blog-post">
+            <h2>Welcome to My Blog</h2>
+            <div class="post-meta">November 2, 2025</div>
+            <p>
+                Welcome to my personal blog! This is where I'll be sharing my thoughts, 
+                experiences, and insights about various topics. Whether it's about my studies, 
+                research, or just everyday life, you'll find it here.
+            </p>
+            <p>
+                I'm excited to start this journey and share my perspective with you. 
+                Stay tuned for more posts coming soon!
+            </p>
+        </article>
+
+        <article class="blog-post">
+            <h2>Getting Started with GitHub Pages</h2>
+            <div class="post-meta">November 2, 2025</div>
+            <p>
+                Today I learned how to create a free website using GitHub Pages. 
+                It's amazing how easy it is to get a site up and running without 
+                spending any money on hosting!
+            </p>
+            <p>
+                The best part is that I can access my website from any device - 
+                my phone, laptop, or any computer with internet access. This makes 
+                it perfect for sharing my work and ideas with others.
+            </p>
+        </article>
+
+        <article class="blog-post">
+            <h2>My Journey in Materials Physics</h2>
+            <div class="post-meta">November 1, 2025</div>
+            <p>
+                As I prepare for my PhD, I'm constantly amazed by the fascinating 
+                world of materials physics. From nanomaterials to quantum mechanics, 
+                there's always something new to learn and explore.
+            </p>
+            <p>
+                I plan to use this blog to document my learning journey and share 
+                interesting findings along the way.
+            </p>
+        </article>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 My Blog. All rights reserved.</p>
+    </footer>
+</body>
+</html>
